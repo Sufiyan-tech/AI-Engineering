@@ -47,4 +47,9 @@ while True:
         "content":ai_reply        
     })
 
+    print("=============Conversion Memory===================")
+    for message in messages:
+        print(f"{message['role']} : {message['content']}")
+    print("=============Conversion Memory===================")
+
 
